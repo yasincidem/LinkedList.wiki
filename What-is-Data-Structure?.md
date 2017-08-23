@@ -16,7 +16,7 @@ Data structure is a method of organizing large amount of data more efficiently s
 Based on the organizing method of a data structure, data structures are divided into two types.
 
 ### 1. Linear Data Structures
-### 1. Non - Linear Data Structures Linear Data Structures
+### 2. Non - Linear Data Structures Linear Data Structures
 
 If a data structure is organizing the data in sequential order, then that data structure is called as Linear Data Structure.
 
