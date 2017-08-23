@@ -9,9 +9,9 @@ Data structure is a method of organizing large amount of data more efficiently s
 
 ### NOTE
 
-☀ Every data structure is used to organize the large amount of data
-☀ Every data structure follows a particular principle
-☀ The operations in a data structure should not violate the basic principle of that data structure.
+* Every data structure is used to organize the large amount of data
+* Every data structure follows a particular principle
+* The operations in a data structure should not violate the basic principle of that data structure.
 
 Based on the organizing method of a data structure, data structures are divided into two types.
 
